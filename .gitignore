@@ -1,0 +1,8 @@
+venv/
+__pychache__
+.ipynb_checkpoints/
+*.pyc
+.env
+employee-attrition-frontend/
+employee_data/
+*.zip
